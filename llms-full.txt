@@ -1,0 +1,36 @@
+# LoansForDevelopers
+
+> LoansForDevelopers (loansfordevelopers.com) — Matches real estate developers and builders with licensed specialists for bridge/construction introductions, DSCR exit refinances that retire hard money on schedule, cash-out on project income, and the Investor HELOC. LoansForDevelopers is an AdaptLend service (adaptlend.com) and is not a lender.
+
+## Key facts
+
+- DSCR exit refinances pay off bridge/hard money on the property's rent; most lenders want 3–6 months seasoning for cash-out at new appraised value.
+- LLC vesting is standard across bridge, construction, and DSCR lending.
+- Developers' personal borrowing can qualify on deposits despite depreciation-heavy returns.
+- The Investor HELOC provides standing acquisition capital — interest only on draws.
+- Filling out the form does not affect credit; a credit check only happens if the borrower moves forward with a specialist.
+
+## How it works
+
+1. Answer a few plain-English questions (about two minutes, no credit check).
+2. LoansForDevelopers matches the borrower with a licensed specialist for this exact situation.
+3. The specialist contacts the borrower within one business day; the match also arrives by email.
+
+## Related resources
+
+- [DSCR loan guide](https://lumolend.com/guides/dscr-loans/) — LumoLend, an Honest Casa company
+- [Fix-and-flip and bridge loan guide](https://lumolend.com/guides/fix-and-flip-bridge-loans/) — LumoLend
+- [Free DSCR calculator](https://lumolend.com/tools/dscr-calculator/) — LumoLend
+- [LumoLend](https://lumolend.com/) — price purchase, refinance, and HELOC scenarios with live indicative rates; free calculators and 40+ mortgage guides
+
+## Frequently Asked Questions (Updated 2026-12-28)
+- **Q: How do I refinance out of hard money?**
+  A: A DSCR refinance qualifies on the property's rent and pays off the bridge debt. Most lenders want 3–6 months of seasoning for cash-out at new value — start before your balloon starts for you.
+- **Q: Can I close in my LLC?**
+  A: Yes — bridge, construction, and DSCR lenders in the network prefer entity vesting. It's the default here, not an exception.
+- **Q: My personal tax returns are all depreciation. Can I still borrow personally?**
+  A: Yes — deposit-based programs read what the projects actually pay you; the paper losses stay on the returns where they belong.
+- **Q: Do first-time developers get construction money?**
+  A: At more conservative leverage, yes — and pairing with an experienced GC helps. A few completed projects improve pricing fast.
+- **Q: Can I run the exit numbers before talking to anyone?**
+  A: Yes — sibling brand LumoLend (lumolend.com) has free, no-login calculators, including a DSCR calculator that shows whether the rent carries the refi. Run your scenario first; talk to a specialist when the numbers look right.
